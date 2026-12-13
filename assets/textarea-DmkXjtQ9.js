@@ -1,0 +1,1 @@
+import{r as s,j as t,k as x}from"./index-TlOoljGA.js";import{fp as o}from"./App-C7YedNey.js";const p=s.forwardRef(({className:a,...e},r)=>t.jsx("textarea",{"data-slot":"textarea",className:x(o,"flex min-h-[88px] py-2.5 leading-relaxed",a),ref:r,...e}));p.displayName="Textarea";export{p as T};
