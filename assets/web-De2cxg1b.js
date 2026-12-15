@@ -1,0 +1,1 @@
+import{gp as r}from"./App-Do2pGl8E.js";import"./index-B4neHJBr.js";class e extends r{async openFile(o){if(!o.blob)throw new Error(e.ERROR_BLOB_MISSING);const b=URL.createObjectURL(o.blob);window.open(b,"_blank")}}e.ERROR_BLOB_MISSING="blob must be provided.";export{e as FileOpenerWeb};
